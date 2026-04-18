@@ -1,0 +1,6 @@
+{
+  "name": "Celestial Gestures: 3D Particle Tree",
+  "description": "An interactive 3D particle system shaped like a Christmas tree, controlled by hand gestures. Open your hand to explode, close it to condense.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": []
+}
